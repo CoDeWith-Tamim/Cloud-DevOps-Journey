@@ -26,3 +26,13 @@ nano dockerfile
 docker run -d -p 8080:80 my-nginx
 docker run -d -p 8080:80 nginx
 docker ps
+cd my-first-docker
+git init
+git add.
+git add .
+git commit -m "feat: First Docker Nginx deployment"
+git config --global user.name "Tamim"
+git config --global user.email "rahmantawhidur685@gmail.com"
+cd my-first-docker
+git add .
+git commit -m "feat: First Docker Nginx deployment"
