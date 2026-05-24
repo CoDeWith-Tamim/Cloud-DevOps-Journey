@@ -36,3 +36,25 @@ git config --global user.email "rahmantawhidur685@gmail.com"
 cd my-first-docker
 git add .
 git commit -m "feat: First Docker Nginx deployment"
+git remote add origin https://github.com/Cloud-DevOps-Journey.git
+git push -u origin master
+git config --global user.name "Tamim"
+git config --global user.email "rahmantawhidur685@gmail.com"
+cd my-first-docker
+git add .
+git commit -m F
+git commit -m "feat: First Docker nginx deployment'
+q
+git commit -m "Feat First Docker Nginx deployment"
+git commit -a
+git config --global user.name "Tamim"
+git config --global user.email "rahmantawhidur685@gmail.com"
+cd my-first-docker 
+git add .
+git commit -m "feat: First Docker Nginx deployment"
+git remite add origin https://github.com/CoDeWith_Tamim/Cloud-Dev
+git remite add origin https://github.com/CoDeWith_Tamim/Cloud-DevOps-Journey.git
+git push -u origin main
+git remote add origin https://github.com/CoDeWith_Tamim/Cloud-DevOps-Journey.git
+git push -u origin main
+git push -u origin master
