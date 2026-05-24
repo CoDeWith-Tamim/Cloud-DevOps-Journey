@@ -1,0 +1,64 @@
+-------------------------------------------------------------------------------->8
+[2026-05-23T10:00:59.528622293Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/USER/.docker/contexts
+[2026-05-23T10:00:59.570123288Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/USER/.docker/contexts os.Symlink <HOME>/.docker/contexts -> /mnt/c/Users/USER/.docker/contexts
+-------------------------------------------------------------------------------->8
+[2026-05-23T10:00:59.911598256Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.aws, linkPath = <HOME>/.aws
+-------------------------------------------------------------------------------->8
+[2026-05-23T10:01:00.280955016Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.azure, linkPath = <HOME>/.azure
+-------------------------------------------------------------------------------->8
+[2026-05-23T10:01:00.667997123Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.docker/features.json, linkPath = ~/.docker/features.json
+-------------------------------------------------------------------------------->8
+[2026-05-23T16:59:57.156339340Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/USER/.docker/contexts
+[2026-05-23T16:59:57.161698135Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/USER/.docker/contexts: syncNoop
+-------------------------------------------------------------------------------->8
+[2026-05-23T16:59:57.580871855Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.aws, linkPath = <HOME>/.aws
+[2026-05-23T16:59:57.583997458Z][docker-desktop-user-distro] no need to symlink <HOME>/.aws to /mnt/c/Users/USER/.aws: they are the same path already
+-------------------------------------------------------------------------------->8
+[2026-05-23T16:59:57.908494487Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.azure, linkPath = <HOME>/.azure
+[2026-05-23T16:59:57.911311389Z][docker-desktop-user-distro] no need to symlink <HOME>/.azure to /mnt/c/Users/USER/.azure: they are the same path already
+-------------------------------------------------------------------------------->8
+[2026-05-23T16:59:58.253387200Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.docker/features.json, linkPath = ~/.docker/features.json
+-------------------------------------------------------------------------------->8
+[2026-05-23T17:01:03.031291306Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/USER/.docker/contexts
+[2026-05-23T17:01:03.036002854Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/USER/.docker/contexts: syncNoop
+-------------------------------------------------------------------------------->8
+[2026-05-23T17:01:03.363972836Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.aws, linkPath = <HOME>/.aws
+[2026-05-23T17:01:03.367360860Z][docker-desktop-user-distro] no need to symlink <HOME>/.aws to /mnt/c/Users/USER/.aws: they are the same path already
+-------------------------------------------------------------------------------->8
+[2026-05-23T17:01:03.682834042Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.azure, linkPath = <HOME>/.azure
+[2026-05-23T17:01:03.686062621Z][docker-desktop-user-distro] no need to symlink <HOME>/.azure to /mnt/c/Users/USER/.azure: they are the same path already
+-------------------------------------------------------------------------------->8
+[2026-05-23T17:01:03.992835556Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.docker/features.json, linkPath = ~/.docker/features.json
+-------------------------------------------------------------------------------->8
+[2026-05-24T04:14:49.880409815Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/USER/.docker/contexts
+[2026-05-24T04:14:49.887510384Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/USER/.docker/contexts: syncNoop
+-------------------------------------------------------------------------------->8
+[2026-05-24T04:14:50.204538464Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.aws, linkPath = <HOME>/.aws
+[2026-05-24T04:14:50.207695678Z][docker-desktop-user-distro] no need to symlink <HOME>/.aws to /mnt/c/Users/USER/.aws: they are the same path already
+-------------------------------------------------------------------------------->8
+[2026-05-24T04:14:50.565226373Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.azure, linkPath = <HOME>/.azure
+[2026-05-24T04:14:50.569150474Z][docker-desktop-user-distro] no need to symlink <HOME>/.azure to /mnt/c/Users/USER/.azure: they are the same path already
+-------------------------------------------------------------------------------->8
+[2026-05-24T04:14:50.956510785Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.docker/features.json, linkPath = ~/.docker/features.json
+-------------------------------------------------------------------------------->8
+[2026-05-24T04:16:31.765199160Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/USER/.docker/contexts
+[2026-05-24T04:16:31.769372906Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/USER/.docker/contexts: syncNoop
+-------------------------------------------------------------------------------->8
+[2026-05-24T04:16:32.018934998Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.aws, linkPath = <HOME>/.aws
+[2026-05-24T04:16:32.021669728Z][docker-desktop-user-distro] no need to symlink <HOME>/.aws to /mnt/c/Users/USER/.aws: they are the same path already
+-------------------------------------------------------------------------------->8
+[2026-05-24T04:16:32.279685646Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.azure, linkPath = <HOME>/.azure
+[2026-05-24T04:16:32.282574900Z][docker-desktop-user-distro] no need to symlink <HOME>/.azure to /mnt/c/Users/USER/.azure: they are the same path already
+-------------------------------------------------------------------------------->8
+[2026-05-24T04:16:32.557120579Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.docker/features.json, linkPath = ~/.docker/features.json
+-------------------------------------------------------------------------------->8
+[2026-05-24T04:19:08.694455362Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/USER/.docker/contexts
+[2026-05-24T04:19:08.698283356Z][docker-desktop-user-distro] syncContextStores <HOME>/.docker/contexts <-> /mnt/c/Users/USER/.docker/contexts: syncNoop
+-------------------------------------------------------------------------------->8
+[2026-05-24T04:19:08.956228033Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.aws, linkPath = <HOME>/.aws
+[2026-05-24T04:19:08.958949079Z][docker-desktop-user-distro] no need to symlink <HOME>/.aws to /mnt/c/Users/USER/.aws: they are the same path already
+-------------------------------------------------------------------------------->8
+[2026-05-24T04:19:09.205024398Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.azure, linkPath = <HOME>/.azure
+[2026-05-24T04:19:09.207688358Z][docker-desktop-user-distro] no need to symlink <HOME>/.azure to /mnt/c/Users/USER/.azure: they are the same path already
+-------------------------------------------------------------------------------->8
+[2026-05-24T04:19:09.479008025Z][docker-desktop-user-distro] linkPathToWindows windowsPath = /mnt/c/Users/USER/.docker/features.json, linkPath = ~/.docker/features.json
