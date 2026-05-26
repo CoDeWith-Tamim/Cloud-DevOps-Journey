@@ -58,3 +58,20 @@ git push -u origin main
 git remote add origin https://github.com/CoDeWith_Tamim/Cloud-DevOps-Journey.git
 git push -u origin main
 git push -u origin master
+git config -global user.name "Tamim"
+git config --global user.name "Tamim"
+git config --global user.email "rahmantawhidur685@gmail.com"
+cd my-first-docker
+git add .
+git commit -m "feat: First Docker Nginx deployment"
+git remote add origin https://github.com/CoDeWith-Tamim/Cloud-DevOps-Journey.git
+git push -u origin master
+git remote add origin https://github.com/CoDeWith-Tamim/Cloid-DavOps-Journey.git
+git push -u origin master
+git remote remove origin
+git remote add origin https://github.com/CoDeWith-Tamim/Cloud-DavOps-Journey.git
+git push -u origin master
+git remote add origin https://github.com/CoDeWith-Tamim/Cloud-DevOps-Journey.git
+git push -u origin master
+git remote add origin https://github.com/CoDeWith-Tamim/Cloud-Docker-Journey.git
+git push -u origin master
